@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.8)
+cmake_minimum_required(VERSION 3.28)
 project(aws_small_house_world)
 
 find_package(ros_gz_sim REQUIRED)
