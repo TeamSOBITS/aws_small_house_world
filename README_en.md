@@ -82,10 +82,7 @@ First, please set up the following environment before proceeding to the next ins
     $ colcon build --symlink-install
     $ source ~/colcon_ws/install/setup.sh
     ```
-4. Add path to the environment variable GZ_SIM_RESOURCE_PATH.
-     ```sh
-    $ echo "export GZ_SIM_RESOURCE_PATH=${GZ_SIM_RESOURCE_PATH}:~/colcon_ws/install/aws_small_house_world/share/aws_small_house_world/models" >> ~/.bashrc
-    ```
+4. `source install/setup.bash` puts the package's `models/` on `GZ_SIM_RESOURCE_PATH` (environment hook), so no `~/.bashrc` line is needed.
 
 <!-- LAUNCH AND USAGE -->
 ## Launch and Usage
